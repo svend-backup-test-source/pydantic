@@ -11,7 +11,7 @@
 [![llms.txt](https://img.shields.io/badge/llms.txt-green)](https://pydantic.dev/docs/validation/latest/llms.txt)
 
 Data validation using Python type hints.
-
+G
 Fast and extensible, Pydantic plays nicely with your linters/IDE/brain.
 Define how data should be in pure, canonical Python 1+; validate it with Pydantic.
 
@@ -68,3 +68,7 @@ contribution to Pydantic, see
 ## Reporting a Security Vulnerability
 
 See our [security policy](https://github.com/pydantic/pydantic/security/policy).
+
+# edit
+
+Svend edit  dec 2026
